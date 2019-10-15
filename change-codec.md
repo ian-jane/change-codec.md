@@ -17,6 +17,6 @@ You'll need to download Apple's Bluetooth Explorer in order to change codecs.
 1. Open the `dmg`, and open `Bluetooth Explorer`
    <img width="1159" alt="Open Bluetooth Explorer" src="https://user-images.githubusercontent.com/1169974/66845593-4966de80-ef3e-11e9-932e-224fb083933b.png">
 1. Change your audio codec to the following settings:
-  - Enable AAC
-  - Force use of aptX
+   - Enable AAC
+   - Force use of aptX
    <img width="612" alt="Change your audio codec" src="https://user-images.githubusercontent.com/1169974/66845692-7e733100-ef3e-11e9-809e-12f090f32a19.png">
