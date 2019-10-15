@@ -26,8 +26,10 @@ You'll need to download Apple's Bluetooth Explorer in order to change codecs.
    
 # Squeezing the most out of AAC
 
-You can increase the AAC bitrate in `Audio Options` but be sure to keep an eye on the graphs. The retransmission percentage is roughly equivalent to packet loss, and if you increase the bitrate too your audio will start cutting out:
+You can increase the AAC bitrate in `Audio Options` but be sure to keep an eye on the graphs. The retransmission percentage is roughly equivalent to packet loss, and if you increase the bitrate too high your audio will start cutting out:
 
 <img width="400" src="https://user-images.githubusercontent.com/1169974/66846622-0f96d780-ef40-11e9-829d-6450094d27ee.png">
+
+The retransmission rate is a function of distance and interference, and you'll need to disconnect/reconnect on each attempt before you find the sweet spot. 
 
    
