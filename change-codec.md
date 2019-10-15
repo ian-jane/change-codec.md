@@ -24,3 +24,9 @@ You'll need to download Apple's Bluetooth Explorer in order to change codecs.
    
    <img width="400" alt="Your codec should now show AAC/aptX" src="https://user-images.githubusercontent.com/1169974/66845948-fb9ea600-ef3e-11e9-92ac-99878fa81b85.png">
    
+# Squeezing the most out of AAC
+
+You can increase the AAC bitrate in `Audio Options` but be sure to keep an eye on the graphs. The retransmission percentage is roughly equivalent to packet loss, and if you increase the bitrate too your audio will start cutting out:
+
+![image](https://user-images.githubusercontent.com/1169974/66846622-0f96d780-ef40-11e9-829d-6450094d27ee.png)
+   
