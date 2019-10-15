@@ -7,7 +7,7 @@ If you're using a high-end bluetooth headset on your Macbook Pro it's likely you
    <img width="400" alt="Inspect the Bluetooth Coded" src="https://user-images.githubusercontent.com/1169974/66844914-28ea5480-ef3d-11e9-9faa-22eb52ef37ac.png">
 1. If you're using AAC or aptX, you can stop here—those are the highest quality codecs.
 
-# Change your codec
+# Change your codec to AAC or aptX
 
 You'll need to download Apple's Bluetooth Explorer in order to change codecs.
 
@@ -20,3 +20,6 @@ You'll need to download Apple's Bluetooth Explorer in order to change codecs.
    - Enable AAC
    - Force use of aptX
    <img width="612" alt="Change your audio codec" src="https://user-images.githubusercontent.com/1169974/66845692-7e733100-ef3e-11e9-809e-12f090f32a19.png">
+1. Disconnect your Bluetooth headset, reconnect it, and *while some music is playing,* inspect your codec. It should now show either AAC or aptX.
+   <img width="400" alt="Your codec should now show AAC/aptX" src="https://user-images.githubusercontent.com/1169974/66845948-fb9ea600-ef3e-11e9-92ac-99878fa81b85.png">
+   
