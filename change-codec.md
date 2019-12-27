@@ -11,7 +11,7 @@ If you're using a high-end bluetooth headset on your Macbook Pro it's likely you
 
 You'll need to download Apple's Bluetooth Explorer in order to change codecs.
 
-1. Head over to [Apple's Developer Downloads](https://download.developer.apple.com/Developer_Tools/)
+1. Head over to [Apple's Developer Downloads](https://developer.apple.com/download/more/?=additional%20tools)
 1. Search for `additional tools` and download `Additional Tools for XCode 11.dmg`
    ![Search for "additional tools"](https://user-images.githubusercontent.com/1169974/66845293-c6458880-ef3d-11e9-945f-85461c0ab605.png)
 1. Open the `dmg`, and open `Bluetooth Explorer`
