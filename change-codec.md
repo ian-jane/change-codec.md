@@ -9,6 +9,8 @@ If you're using a high-end bluetooth headset on your Macbook Pro it's likely you
 
 # Change your codec to AAC or aptX
 
+_UPDATE: It looks like Apple has silently dropped support for aptX, leaving only AAC_
+
 You'll need to download Apple's Bluetooth Explorer in order to change codecs.
 
 1. Head over to [Apple's Developer Downloads](https://developer.apple.com/download/more/?=additional%20tools)
